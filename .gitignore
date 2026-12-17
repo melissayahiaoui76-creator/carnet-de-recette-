@@ -1,0 +1,7 @@
+#personnel
+liste-courses.txt
+#temporaire
+*.tmp
+brouillons/
+#secret: jms sur github
+.env
