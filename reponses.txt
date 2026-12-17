@@ -1,0 +1,13 @@
+Q1.girhub relie mon adress mail a mon compte giothub , il affcihe mes donnée , sinon il reste avec ladresse configurée en local 
+Q2.il est plus securisee ,car on peut limiter ses droits. limite les risque en cas de la fuite sur une machine partagèe 
+25 ajoutee et 1 suppr 
+gitlab et bitbucket
+Q3.Vrai , git na pas besoin de connexion car il,garde historique 
+faux git na pas besoin de github pour versionner des projets 
+faux appart si je fais git push
+vrai via un serveur local sans github
+vrai 
+Q4.git est un varnet ou on peut ecrire ce que on veut chez nous et on peut les lires , gith
+ub est l'étgère ou on dipose une copie de carnet^pour que les autres puissent le consulter ; ajouter leurs propres
+SI tu modifie un fichier apres git add sans refaire git add, cette modifictaion rreste e, dehors vde commit
+donc absente dans github apres push	
