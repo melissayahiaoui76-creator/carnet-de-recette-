@@ -5,3 +5,6 @@ liste-courses.txt
 brouillons/
 #secret: jms sur github
 .env
+*.log
+!garder.log
+
